@@ -155,6 +155,39 @@ text-align: center;
 main { padding-top: var(--header-h); }
 .hero {
 background: #0a0f18;
+position: relative;
+overflow: hidden;
+}
+.hero-bg {
+position: absolute;
+inset: 0;
+width: 100%;
+height: 100%;
+z-index: 0;
+pointer-events: none;
+}
+.hero-bg-svg {
+display: block;
+width: 100%;
+height: 100%;
+opacity: 0.6;
+}
+.hero-bg-shade {
+position: absolute;
+inset: 0;
+z-index: 1;
+pointer-events: none;
+background:
+linear-gradient(to right, #0a0f18 0%, rgba(10,15,24,0.92) 45%, rgba(10,15,24,0.35) 75%, rgba(10,15,24,0) 100%),
+linear-gradient(to bottom, rgba(10,15,24,0) 60%, rgba(10,15,24,0.85) 100%);
+}
+.hero-grid { position: relative; z-index: 2; }
+@media (max-width: 860px) {
+.hero-bg-shade {
+background:
+linear-gradient(to bottom, rgba(10,15,24,0.9) 0%, rgba(10,15,24,0.85) 60%, rgba(10,15,24,0.95) 100%);
+}
+.hero-bg-svg { opacity: 0.4; }
 }
 .hero-grid {
 display: grid;
@@ -402,6 +435,7 @@ font-size: 1.02rem;
 color: var(--text-muted);
 }
 
+
 /* Atuação */
 .focus-grid {
 display: grid;
@@ -604,6 +638,61 @@ animation: none !important;
 
 <main id="conteudo">
 <section class="hero" id="inicio" aria-labelledby="hero-title">
+<div class="hero-bg" aria-hidden="true">
+<svg class="hero-bg-svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+<rect width="1600" height="900" fill="#0a0f18"/>
+<g fill="none" stroke="#C9A961" stroke-linecap="round" stroke-width="1" stroke-opacity="0.12">
+<path d="M-40 720 L1640 160"/>
+<path d="M-40 540 L1640 30"/>
+<path d="M120 900 L980 -40"/>
+<path d="M300 900 L1220 -40"/>
+<path d="M520 900 L1600 260"/>
+<path d="M0 420 C360 380 620 520 1000 430 S1460 300 1640 360"/>
+<path d="M0 640 C300 600 540 700 820 640 S1320 560 1640 620"/>
+<path d="M0 260 C400 300 700 180 1080 240 S1500 330 1640 250"/>
+<path d="M180 0 C220 260 160 520 240 900"/>
+<path d="M440 0 C480 300 420 600 500 900"/>
+<path d="M760 0 C720 260 800 560 760 900"/>
+<path d="M1060 0 C1000 280 1100 600 1040 900"/>
+<path d="M1340 0 C1300 300 1380 620 1320 900"/>
+<path d="M60 120 L560 120 L560 340 L60 340 Z"/>
+<path d="M600 500 L900 500 L900 760 L600 760 Z"/>
+<path d="M940 120 L1240 120 L1240 300 L940 300 Z"/>
+<path d="M120 600 L380 600 L380 820 L120 820 Z"/>
+<path d="M1100 420 L1500 420 L1500 560 L1100 560 Z"/>
+<path d="M1280 700 L1520 700 L1520 880 L1280 880 Z"/>
+<path d="M640 60 L700 60 L700 200 L640 200 Z"/>
+<path d="M1420 60 L1560 60 L1560 210 L1420 210 Z"/>
+</g>
+<g fill="none" stroke="#C9A961" stroke-linecap="round" stroke-width="1.8" stroke-opacity="0.28">
+<path d="M-40 720 L1640 160"/>
+<path d="M0 420 C360 380 620 520 1000 430 S1460 300 1640 360"/>
+<path d="M440 0 C480 300 420 600 500 900"/>
+<path d="M1060 0 C1000 280 1100 600 1040 900"/>
+<path d="M120 900 L980 -40"/>
+</g>
+<g fill="#C9A961">
+<circle cx="240" cy="640" r="2.4" fill-opacity="0.35"/>
+<circle cx="380" cy="740" r="2.8" fill-opacity="0.4"/>
+<circle cx="520" cy="560" r="2.2" fill-opacity="0.3"/>
+<circle cx="170" cy="520" r="2" fill-opacity="0.3"/>
+<circle cx="640" cy="700" r="3" fill-opacity="0.45"/>
+<circle cx="780" cy="480" r="2.2" fill-opacity="0.3"/>
+<circle cx="900" cy="620" r="2.6" fill-opacity="0.4"/>
+<circle cx="1040" cy="520" r="2.2" fill-opacity="0.3"/>
+<circle cx="1180" cy="400" r="2" fill-opacity="0.25"/>
+<circle cx="1320" cy="300" r="2.4" fill-opacity="0.25"/>
+<circle cx="860" cy="260" r="2.2" fill-opacity="0.25"/>
+<circle cx="600" cy="300" r="2.4" fill-opacity="0.3"/>
+<circle cx="320" cy="300" r="2" fill-opacity="0.3"/>
+<circle cx="460" cy="180" r="2" fill-opacity="0.25"/>
+<circle cx="1200" cy="650" r="2.6" fill-opacity="0.35"/>
+<circle cx="700" cy="860" r="2.4" fill-opacity="0.35"/>
+<circle cx="100" cy="860" r="2.8" fill-opacity="0.4"/>
+</g>
+</svg>
+<div class="hero-bg-shade"></div>
+</div>
 <div class="hero-grid">
 <div class="hero-text">
 <div class="hero-brand">
@@ -668,6 +757,7 @@ animation: none !important;
 </div>
 </div>
 </section>
+
 
 <section class="section" id="atuacao" aria-labelledby="atuacao-title">
 <div class="section-inner">
