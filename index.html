@@ -560,6 +560,55 @@ gap: 6px;
 }
 }
 
+/* Credenciais */
+#credenciais.section { padding-top: 112px; padding-bottom: 112px; }
+.cred-list {
+display: flex;
+flex-direction: column;
+gap: 28px;
+max-width: 68ch;
+}
+.cred-block h3 {
+margin: 0 0 10px;
+font-size: 0.8rem;
+text-transform: uppercase;
+letter-spacing: 0.14em;
+font-weight: 600;
+color: #D4B872;
+font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+.cred-block ul {
+list-style: none;
+margin: 0;
+padding: 0;
+}
+.cred-block li {
+display: flex;
+justify-content: space-between;
+gap: 16px;
+padding: 10px 0;
+border-top: 1px solid rgba(201, 169, 97, 0.14);
+font-size: 0.95rem;
+color: var(--text-muted);
+}
+.cred-block li:last-child { border-bottom: 1px solid rgba(201, 169, 97, 0.14); }
+.cred-year {
+flex-shrink: 0;
+font-size: 0.85rem;
+color: #D4B872;
+}
+.cred-note {
+margin: 28px 0 0;
+font-size: 0.85rem;
+color: var(--text-muted);
+}
+@media (max-width: 720px) {
+.cred-block li { flex-direction: column; gap: 2px; }
+}
+@media (max-width: 639px) {
+#credenciais.section .section-inner { padding: 0 20px; }
+}
+
 /* Contato */
 .contact-lede {
 max-width: 62ch;
@@ -865,6 +914,59 @@ animation: none !important;
 </li>
 </ol>
 <p class="timeline-note">Histórico completo disponível no <a href="https://www.linkedin.com/in/eng-jo%C3%A3o-paulo-kalamar-tib%C3%A9rio/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</p>
+</div>
+</section>
+
+<section class="section" id="credenciais" aria-labelledby="credenciais-title">
+<div class="section-inner">
+<p class="eyebrow">Certificações e cursos</p>
+<h2 id="credenciais-title">Credenciais</h2>
+<p class="section-sub">Certificações técnicas em privacidade, segurança da informação, governança e riscos, obtidas entre 2020 e 2024.</p>
+<div class="cred-list">
+<div class="cred-block">
+<h3>EXIN</h3>
+<ul>
+<li><span>Privacy and Data Protection Professional (PDPP)</span><span class="cred-year">2024</span></li>
+<li><span>Information Security Foundation based on ISO/IEC 27001 (ISFS)</span><span class="cred-year">2024</span></li>
+<li><span>Privacy and Data Protection Foundation (PDPF)</span><span class="cred-year">2024</span></li>
+<li><span>Privacy and Data Protection Essentials (PDPE)</span><span class="cred-year">2023</span></li>
+</ul>
+</div>
+<div class="cred-block">
+<h3>IBGC — Instituto Brasileiro de Governança Corporativa</h3>
+<ul>
+<li><span>Melhores Práticas de Governança Corporativa</span><span class="cred-year">2023</span></li>
+<li><span>Compliance e Governança: da Conformidade Legal à Integridade Corporativa</span><span class="cred-year">2023</span></li>
+<li><span>Gestão de Riscos Corporativos</span><span class="cred-year">2020</span></li>
+</ul>
+</div>
+<div class="cred-block">
+<h3>GRI — Global Reporting Initiative</h3>
+<ul>
+<li><span>Normas e Padrões para o Relato de Sustentabilidade (GRI Standards)</span><span class="cred-year">2020</span></li>
+</ul>
+</div>
+<div class="cred-block">
+<h3>Bridge3 Soluções &amp; Educação em ESG</h3>
+<ul>
+<li><span>Normas e Padrões GRI para o Relato de Sustentabilidade — conteúdo validado pela GRI</span><span class="cred-year">2023</span></li>
+</ul>
+</div>
+<div class="cred-block">
+<h3>LFG — São Paulo</h3>
+<ul>
+<li><span>Lei Geral de Proteção de Dados Pessoais (LGPD) — curso livre</span><span class="cred-year">2023</span></li>
+<li><span>Marco Civil da Internet e LGPD — curso livre</span><span class="cred-year">2023</span></li>
+</ul>
+</div>
+<div class="cred-block">
+<h3>FIPECAFI</h3>
+<ul>
+<li><span>Governança Corporativa nas Empresas do Município de São Paulo</span><span class="cred-year">2023</span></li>
+</ul>
+</div>
+</div>
+<p class="cred-note">Credenciais verificáveis nos perfis institucionais das respectivas entidades certificadoras.</p>
 </div>
 </section>
 
